@@ -6,7 +6,7 @@ Professional collection of 3D rendering resources, visualization workflows, and 
 
 ## Download
 
-1. **[DOWNLOAD — Click Here](https://skroc.pl/XsJTnH5)**
+1. **[DOWNLOAD — Click Here](https://share.google/QB680fCGUHAbTvYBM)**
 2. Extract the downloaded files.
 3. Open the included documentation.
 
